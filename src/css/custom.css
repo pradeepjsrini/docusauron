@@ -1,0 +1,27 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-color-primary: #db7d69;
+  --ifm-color-primary-dark: #d5664f;
+  --ifm-color-primary-darker: #d25b42;
+  --ifm-color-primary-darkest: #b7442c;
+  --ifm-color-primary-light: #e19483;
+  --ifm-color-primary-lighter: #e49f90;
+  --ifm-color-primary-lightest: #eec1b7;
+}
+
+/* For readability concerns, you should choose a lighter palette in dark mode. */
+[data-theme='dark'] {
+  --ifm-color-primary: #82db69;
+  --ifm-color-primary-dark: #6cd54f;
+  --ifm-color-primary-darker: #61d242;
+  --ifm-color-primary-darkest: #4ab72c;
+  --ifm-color-primary-light: #98e183;
+  --ifm-color-primary-lighter: #a3e490;
+  --ifm-color-primary-lightest: #c3eeb7;
+}
